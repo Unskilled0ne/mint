@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `mint` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # mint
 
 **Security tokens minted from UUIDv4 / `secrets`, not UUIDv1 — host-MAC and timestamp leakage proven blocked both ways in CI.**
